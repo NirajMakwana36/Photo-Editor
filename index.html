@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <main>
+      <section>
+        <div class="left">
+          <div class="top">
+            <label for="input-file" id="file-label">
+              <i class="fa-solid fa-plus"></i>
+              <input type="file" id="input-file" hidden />
+            </label>
+            <button class="reset-btn btn">
+              <i class="fa-solid fa-rotate"></i>
+            </button>
+            <button class="download-btn btn">
+              <i class="fa-solid fa-download"></i>
+            </button>
+            <select name="" id="theme-select">
+              <option value="dark">Dark</option>
+              <option value="light">Light</option>
+            </select>
+          </div>
+          <div class="bottom">
+            <div class="inside-canvas">
+              <i class="fa-solid fa-image"></i>
+              <h1>No image uploaded</h1>
+            </div>
+            <canvas id="canvaImg"> </canvas>
+          </div>
+        </div>
+        <div class="right">
+          <div class="filters">
+            <h2>Filters</h2>
+          </div>
+          <div class="presets"></div>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
