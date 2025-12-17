@@ -10,12 +10,12 @@ let filters = {
     max: 100,
   },
   contrast: {
-    value: 100,   // ✅ FIX
+    value: 100,   
     min: 0,
     max: 200,
   },
   saturate: {
-    value: 100,   // ✅ FIX
+    value: 100,   
     min: 0,
     max: 200,
   },

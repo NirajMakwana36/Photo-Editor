@@ -103,7 +103,6 @@ input[type="range"] {
   outline: none;
 }
 
-/* Thumb */
 input[type="range"]::-webkit-slider-thumb {
   -webkit-appearance: none;
   height: 16px;
